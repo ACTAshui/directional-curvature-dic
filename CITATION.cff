@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Citation metadata for the directional curvature solver example."
+type: software
+title: "Directional Curvature Regularization for Localized Strain Reconstruction — scalar solver example"
+authors:
+  - family-names: "Jin"
+    given-names: "Congkai"
+  - family-names: "Yang"
+    given-names: "Fengpeng"
+repository-code: "https://github.com/ACTAshui/directional-curvature-dic"
+version: "1.1.0"
+license: MIT
+abstract: "A self-contained Python solver illustrating directional curvature regularization for horizontal displacement estimation on a synthetic speckle pair."
+keywords:
+  - digital image correlation
+  - directional curvature regularization
+  - strain reconstruction
